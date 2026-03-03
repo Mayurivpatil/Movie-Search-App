@@ -1,16 +1,11 @@
-# React + Vite
+The application is a Single Page Application built with React and Vite. I structured the project into components, pages, context, and API layers for clean architecture.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The app fetches movie data from the OMDb API using async/await. I implemented proper error handling by validating API responses and displaying user-friendly error messages.
 
-Currently, two official plugins are available:
+For state management, I used React’s Context API to manage favorites globally and persisted them using localStorage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React Router is used for dynamic routing, especially for the movie details page using route parameters.
 
-## React Compiler
+I also implemented loading spinners, conditional rendering, and responsive layout using Bootstrap grid system.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The project demonstrates API integration, state management, and component reusability.
